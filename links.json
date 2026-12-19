@@ -1,0 +1,53 @@
+{
+  "brandName": "تواصل",
+  "ownerTitle": "مطور أندرويد · ألعاب · ويب",
+  "kicker": "مطور أندرويد · ألعاب · تطبيقات ويب",
+  "headline": "أبني تطبيقات وألعاب ومواقع بفكرة ذكية.",
+  "lead": "أطوّر تطبيقات أندرويد وألعاباً وتطبيقات ويب. تابع أعمالي وكواليس التطوير أو تواصل معي مباشرة عبر حساباتي الرسمية.",
+  "aboutHeading": "مطور تطبيقات أندرويد وألعاب وتطبيقات ويب",
+  "aboutBio": "أحوّل الأفكار إلى تطبيقات أندرويد سريعة، وألعاب ممتعة، وتطبيقات ويب حديثة.",
+  "responseNote": "متاح للمشاريع والتعاون · الرد خلال 24 ساعة",
+  "location": "متاح للعمل عن بُعد",
+  "email": "",
+  "accounts": {
+    "telegram": {
+      "handle": "@your_telegram",
+      "url": "https://t.me/your_telegram",
+      "description": "للتواصل المباشر ومناقشة أفكار التطبيقات والمشاريع الجديدة.",
+      "ctaLabel": "مراسلة مباشرة",
+      "categoryMeta": "تواصل مباشر · الرد الأسرع"
+    },
+    "telegram_channel": {
+      "handle": "@your_channel",
+      "url": "https://t.me/your_channel",
+      "description": "تحديثات المشاريع، نسخ تجريبية، وأخبار التطوير أولاً بأول.",
+      "ctaLabel": "الانضمام للقناة",
+      "categoryMeta": "بث مباشر · تحديثات مستمرة"
+    },
+    "tiktok": {
+      "handle": "@your_tiktok",
+      "url": "https://www.tiktok.com/@your_tiktok",
+      "description": "مقاطع قصيرة من كواليس برمجة الألعاب وتطبيقات الأندرويد.",
+      "ctaLabel": "متابعة على تيك توك",
+      "categoryMeta": "مقاطع قصيرة · محتوى برمجي"
+    },
+    "instagram": {
+      "handle": "@your_instagram",
+      "url": "https://www.instagram.com/your_instagram",
+      "description": "استعراض واجهات التطبيقات، لقطات الألعاب، ويوميات التطوير.",
+      "ctaLabel": "زيارة حساب إنستغرام",
+      "categoryMeta": "أعمال ولقطات · تفاعل يومي"
+    }
+  },
+  "platforms": [
+    {
+      "id": "cinema_world",
+      "name": "عالم السينما",
+      "subtitle": "منصتي الخاصة · بث وترفيه",
+      "url": "https://example.com",
+      "description": "منصة متكاملة لاكتشاف الأفلام والمسلسلات بتجربة سريعة وتصميم عصري من تطويري.",
+      "ctaLabel": "زيارة عالم السينما",
+      "accent": "violet"
+    }
+  ]
+}
