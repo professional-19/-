@@ -12,28 +12,28 @@
   "accounts": {
     "telegram": {
       "handle": "@your_telegram",
-      "url": "https://t.me/your_telegram",
+      "url": "https://t.me/q8_18",
       "description": "للتواصل المباشر ومناقشة أفكار التطبيقات والمشاريع الجديدة.",
       "ctaLabel": "مراسلة مباشرة",
       "categoryMeta": "تواصل مباشر · الرد الأسرع"
     },
     "telegram_channel": {
       "handle": "@your_channel",
-      "url": "https://t.me/your_channel",
+      "url": "https://t.me/cnwisb",
       "description": "تحديثات المشاريع، نسخ تجريبية، وأخبار التطوير أولاً بأول.",
       "ctaLabel": "الانضمام للقناة",
       "categoryMeta": "بث مباشر · تحديثات مستمرة"
     },
     "tiktok": {
       "handle": "@your_tiktok",
-      "url": "https://www.tiktok.com/@your_tiktok",
+      "url": "https://www.tiktok.com/@l1._ii?_r=1&_t=ZS-9CLRTWyjksm",
       "description": "مقاطع قصيرة من كواليس برمجة الألعاب وتطبيقات الأندرويد.",
       "ctaLabel": "متابعة على تيك توك",
       "categoryMeta": "مقاطع قصيرة · محتوى برمجي"
     },
     "instagram": {
       "handle": "@your_instagram",
-      "url": "https://www.instagram.com/your_instagram",
+      "url": "https://www.instagram.com/pf.v4?gwpx=MXA2d29kZzF1bno4cA==",
       "description": "استعراض واجهات التطبيقات، لقطات الألعاب، ويوميات التطوير.",
       "ctaLabel": "زيارة حساب إنستغرام",
       "categoryMeta": "أعمال ولقطات · تفاعل يومي"
@@ -44,7 +44,7 @@
       "id": "cinema_world",
       "name": "عالم السينما",
       "subtitle": "منصتي الخاصة · بث وترفيه",
-      "url": "https://example.com",
+      "url": "https://cinema.iraq.surge.sh/",
       "description": "منصة متكاملة لاكتشاف الأفلام والمسلسلات بتجربة سريعة وتصميم عصري من تطويري.",
       "ctaLabel": "زيارة عالم السينما",
       "accent": "violet"
